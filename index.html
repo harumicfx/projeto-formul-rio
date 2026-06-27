@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>trabsexta</title>
+  </head>
+  <body>
+      <!-- ✅ TESTE 12: Elemento nav com id navbar -->
+    <nav id="navbar">
+        <!-- ✅ TESTE 13 e 18: Header vem antes dos links -->
+        <header>Documentação CSS Básico</header>
+        
+        <!-- ✅ TESTE 14, 15, 16, 17, 19, 20: Um link para cada seção -->
+        <a href="#Introdução_ao_CSS" class="nav-link">Introdução ao CSS</a>
+        <a href="#Sintaxe_e_Seletores" class="nav-link">Sintaxe e Seletores</a>
+        <a href="#Cores_e_Fundos" class="nav-link">Cores e Fundos</a>
+        <a href="#Modelo_de_Caixa" class="nav-link">Modelo de Caixa</a>
+        <a href="#Layout_e_Posicionamento" class="nav-link">Layout e Posicionamento</a>
+    </nav>
+
+    <!-- ✅ TESTE 1: Elemento main com id main-doc -->
+    <main id="main-doc">
+
+        <!-- ✅ TESTE 2, 3, 4: 5 seções com classe main-section -->
+        <section class="main-section" id="Introdução_ao_CSS">
+            <!-- ✅ TESTE 5 e 6: Primeiro elemento é header com texto -->
+            <header>Introdução ao CSS</header>
+            
+            <!-- ✅ TESTE 9: Elementos p -->
+            <p>CSS (Cascading Style Sheets) é uma linguagem de estilo usada para descrever a apresentação de um documento escrito em HTML ou XML.</p>
+            <p>O CSS separa o conteúdo da representação visual do site, facilitando a manutenção e o compartilhamento de arquivos.</p>
+            <p>Com ele, você controla cores, fontes, layouts, animações e adaptações para diferentes dispositivos.</p>
+
+            <!-- ✅ TESTE 10: Elemento code -->
+            <code>body { color: black; }</code>
+
+            <!-- ✅ TESTE 11: Elementos li -->
+            <ul>
+                <li>CSS significa Folhas de Estilo em Cascata.</li>
+                <li>É uma linguagem de estilo, não de programação.</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="Sintaxe_e_Seletores">
+            <header>Sintaxe e Seletores</header>
+            
+            <p>A sintaxe do CSS é composta por um seletor e um bloco de declarações. O seletor aponta para o elemento HTML que será estilizado.</p>
+            <p>As declarações contêm uma propriedade e um valor, separados por dois pontos e terminados por ponto e vírgula.</p>
+            <p>Existem vários tipos de seletores: de elemento, de classe, de id, universais e combinadores.</p>
+
+            <code>seletor { propriedade: valor; }</code>
+            <code>.classe { margin: 10px; }</code>
+
+            <ul>
+                <li>Seletores de classe começam com ponto (.)</li>
+                <li>Seletores de ID começam com cerquilha (#)</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="Cores_e_Fundos">
+            <header>Cores e Fundos</header>
+            
+            <p>Você pode definir cores para texto, bordas e fundos usando nomes, valores hexadecimais, RGB, RGBA ou HSL.</p>
+            <p>A propriedade background permite controlar imagem, cor, repetição e posição do fundo de um elemento.</p>
+            <p>Gradientes também são permitidos como valores de fundo, criando transições suaves entre cores.</p>
+
+            <code>background-color: #f0f0f0;</code>
+            <code>color: rgb(255, 0, 0);</code>
+
+            <ul>
+                <li>Transparência pode ser adicionada com RGBA</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="Modelo_de_Caixa">
+            <header>Modelo de Caixa</header>
+            
+            <p>Todo elemento HTML é tratado como uma caixa retangular. O modelo de caixa descreve o espaço ocupado por um elemento.</p>
+            <p>Ele é composto por: conteúdo, preenchimento (padding), borda (border) e margem (margin).</p>
+            <p>Entender esse modelo é fundamental para controlar espaçamentos e tamanhos no layout.</p>
+            <p>A propriedade box-sizing pode alterar como o tamanho total é calculado.</p>
+
+            <code>box-sizing: border-box;</code>
+
+            <ul>
+                <li>Padding é o espaço interno</li>
+                <li>Margin é o espaço externo</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="Layout_e_Posicionamento">
+            <header>Layout e Posicionamento</header>
+            
+            <p>CSS oferece vários métodos para criar layouts: Float, Flexbox, Grid e Posicionamento.</p>
+            <p>O Flexbox é ideal para alinhamentos unidimensionais, enquanto o Grid trabalha com linhas e colunas bidimensionais.</p>
+            <p>O posicionamento pode ser estático, relativo, absoluto, fixo ou pegajoso (sticky).</p>
+
+            <code>display: flex;</code>
+            <code>position: relative;</code>
+
+            <ul>
+                <li>Flexbox simplifica alinhamento vertical e horizontal</li>
+            </ul>
+        </section>
+
+    </main>
+    <script src="https://cdn.freecodecamp.org/testable-projects-fcc/v1/bundle.js"></script>
+  
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
